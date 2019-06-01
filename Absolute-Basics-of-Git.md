@@ -11,7 +11,7 @@ Git only cares about files and doesn't store empty directories in the project. A
 MyProject/scad/object1/.deleteme
 
 ## Tracked vs Untracked Files
-By default when you create a file in your project it is untracked. That is Git is unaware of this file. Any changes to this file will not be stored and no other copy of the repository will have access to the file. You can add a file from the command line using
+By default when you create a file in your project it is untracked. That is, Git is unaware of this file. Any changes to this file will not be stored and no other copy of the repository will have access to the file. You can add a file from the command line using
 `git add [path_to_file(s)/folder]`
 There are also GUI based Git programs such as TortoiseGit and Github for Desktop which can help with Git functionality and will suggest untracked/unversioned files to add to the project.
 
