@@ -1,0 +1,5 @@
+Git stores history in a tree-like structure. Each commit acts like a node in an ever growing truck and any one commit can be split off from the trunk into a sub-tree or branch.
+
+By default a git repository has a single branch called _master_ (the tree trunk in the above example). Any commit made to master can be split into a new branch. Any other branch can also be split into a new branch. Where the tree analogy breaks down somewhat is that when you're done making changes you can merge a branch back into any other branch. Once merged branches can be deleted. There are multiple ways to merge branches. More on this later.
+
+The general rule of thumb is that _master_ branch should contain a "runnable" but not necessarily stable version of the project. That means for software projects that it should compile and ideally run. Stable versions should be maintained in their own version branch and maintained until the next stable branch is ready to be developed.
