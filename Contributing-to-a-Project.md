@@ -30,11 +30,11 @@ Click the button and if you're logged in you'll be presented with a page with a 
 
 ![Forking](https://github.com/drentsoft/WDM_git_tutorial/blob/wiki_images/forking.PNG)
 
+As an additional point of interest if you click on the number next to fork you can see a list of the most active forks for the project.
+
 # Local Repository
 
 Once the project is forked you'll most likely want to dive in and start making changes. You can download a local copy of your fork, as mentioned above, called a clone.
-
-
 
 Navigate to your desired directory on your computer.
 
