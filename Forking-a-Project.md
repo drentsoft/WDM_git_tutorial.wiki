@@ -10,6 +10,8 @@ Forking allows you have your own working copy of a publicly hosted Git project. 
 
 Forking is not an inherent function of Git, rather it is part of the web hosting services that provide Git services (such as Github, Bitbucket, Gitlab etc). It is a special form of project clone.
 
+In theory you can always email a project maintainer and ask them to apply changes you've made in your clone but most likely you'll just irritate them when there's an existing sytem in place for contributing.
+
 You can read more detailed information at the links below.
 
 https://github.community/t5/Support-Protips/The-difference-between-forking-and-cloning-a-repository/ba-p/1372
@@ -31,16 +33,4 @@ Click the button and if you're logged in you'll be presented with a page with a 
 ![Forking](https://github.com/drentsoft/WDM_git_tutorial/blob/wiki_images/forking.PNG)
 
 As an additional point of interest if you click on the number next to fork you can see a list of the most active forks for the project.
-
-# Local Repository
-
-Once the project is forked you'll most likely want to dive in and start making changes. You can download a local copy of your fork, as mentioned above, called a clone.
-
-Navigate to your desired directory on your computer.
-
-If you are using TortoiseGit it provides a context menu in the file manager, right click and select Git Clone. If you have copied the URL it should pre-populate the remote field.
-
-If you are using command line tools you can run `git clone [repository_url]`.
-
-Git will now create a folder in the current directory and populate it with the data from your fork.
 
