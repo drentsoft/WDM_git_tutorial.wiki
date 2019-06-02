@@ -26,6 +26,10 @@ Hopefully your changes will eventually be merged with the original project's mas
 
 `$ git branch -d my_feature_branch`
 
+You can also delete the branch on your fork using
+
+`$ git push origin -d my_feature_branch`
+
 For more information on the pull request workflow see below.
 
 https://docs.godotengine.org/en/3.1/community/contributing/pr_workflow.html
