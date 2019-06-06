@@ -6,12 +6,24 @@ For now we'll just cover ignoring files locally and in the project repository.
 
 If you want all copies of the repository to ignore a file you can add the file(s) to an invisible file in the root of the git directory called **.gitignore**
 
-Sometimes however you may not want to clutter all copies of the repository with ignoring files only you care about. There are generally two scenarios I've found when this is the case. The first is that you create a test file that relates only to your working feature branch. While you might want to propagate your changes to the project as a whole others may not need your test file. If the file isn't already in the project elsewhere there's no need to ignore it everywhere, just in your own repository. Another scenario would be if you have intermediate files that you created to make something you may not want to commit them, only the resulting file.
+Sometimes, however, you may not want to clutter all copies of the repository with ignoring files only you care about. There are generally two scenarios I've found when this is the case. The first is that you create a test file that relates only to your working feature branch. While you might want to propagate your changes to the project as a whole others may not need your test file. If the file isn't already in the project elsewhere there's no need to ignore it everywhere, just in your own repository. Another scenario would be if you have intermediate files that you created to make something you may not want to commit them, only the resulting file.
 
 To ignore a file in your local repository add a reference to it in
 
 `.git/info/exclude`
 
+# Ignoring Files in Github
+
+There is no real need to ignore files if working directly on your fork in the browser as you have full control of the files that are added to the repository. You either create them in the browser or upload them from your computer. However if you intend for other people to fork your project or to eventually work on a local clone it's best to set up a .gitignore file in your repository.
+
+# Ignoring Files Already in the Repository
+
+Sometimes you may find you've accidentally added files to the project that you want to ignore. There are ways to remove them from the repository history. More on this later.
+
 For more information on ignoring files see below.
 
 https://git-scm.com/docs/gitignore
+
+Github has a repository containing example .gitignore files for various programming languages and project types. For example when making a Godot engine game you want to ignore certain import files.
+
+https://github.com/github/gitignore
